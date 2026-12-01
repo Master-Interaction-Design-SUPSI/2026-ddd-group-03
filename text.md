@@ -1,6 +1,6 @@
 ---
 title: From human creation to artificial generation
-authors: Group 3
+authors: Group 3 V
 ---
 
 Artificial intelligence is often presented as a technology capable of generating original content, seemingly detached from the material processes and human labour that make it possible. Yet behind these outputs lies an extensive body of human creativity: books, images, music, films, journalistic articles and other cultural works. This research explores one dimension of the Materialities of AI: the collection and incorporation of human-created works into AI systems, and the implications for consent, ownership, recognition and compensation.
