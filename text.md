@@ -1,6 +1,6 @@
 ---
 title: From human creation to artificial generation
-authors: Group 3
+authors: Group 3 - Noemi Ciaravolo e Vacondio Valeria Irene
 ---
 
 
